@@ -1,0 +1,8 @@
+{"Records": [
+  {"eventSource": "s3.amazonaws.com", "eventName": "GetObject", "userIdentity": {"arn": "arn:aws:sts::111122223333:assumed-role/outage-etl/s1", "sessionContext": {"sessionIssuer": {"arn": "arn:aws:iam::111122223333:role/outage-etl"}}}, "requestParameters": {"bucketName": "demo-bucket"}},
+  {"eventSource": "s3.amazonaws.com", "eventName": "GetObject", "userIdentity": {"arn": "arn:aws:sts::111122223333:assumed-role/outage-etl/s2", "sessionContext": {"sessionIssuer": {"arn": "arn:aws:iam::111122223333:role/outage-etl"}}}, "requestParameters": {"bucketName": "demo-bucket"}},
+  {"eventSource": "s3.amazonaws.com", "eventName": "PutObject", "userIdentity": {"arn": "arn:aws:sts::111122223333:assumed-role/outage-etl/s3", "sessionContext": {"sessionIssuer": {"arn": "arn:aws:iam::111122223333:role/outage-etl"}}}, "requestParameters": {"bucketName": "demo-bucket"}},
+  {"eventSource": "s3.amazonaws.com", "eventName": "ListObjects", "userIdentity": {"arn": "arn:aws:sts::111122223333:assumed-role/billing-etl/s4", "sessionContext": {"sessionIssuer": {"arn": "arn:aws:iam::111122223333:role/billing-etl"}}}, "requestParameters": {"bucketName": "demo-bucket"}},
+  {"eventSource": "s3.amazonaws.com", "eventName": "GetObject", "userIdentity": {"arn": "arn:aws:sts::111122223333:assumed-role/notebook/s5", "sessionContext": {"sessionIssuer": {"arn": "arn:aws:iam::111122223333:role/notebook"}}}, "requestParameters": {"bucketName": "demo-bucket"}},
+  {"eventSource": "kms.amazonaws.com", "eventName": "Decrypt", "userIdentity": {"arn": "arn:aws:sts::111122223333:assumed-role/billing-etl/s6", "sessionContext": {"sessionIssuer": {"arn": "arn:aws:iam::111122223333:role/billing-etl"}}}, "requestParameters": {"bucketName": "demo-bucket"}}
+]}
