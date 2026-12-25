@@ -1,0 +1,3 @@
+role_arn,project
+arn:aws:iam::111122223333:role/outage-etl,outage
+arn:aws:iam::111122223333:role/billing-etl,billing
